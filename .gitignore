@@ -26,3 +26,5 @@ node_modules/
 .claude/settings.local.json
 .ruff_cache/
 .pytest_cache/
+# 실제 DB 업그레이드 전 백업(DB 사본은 커밋하지 않는다)
+/backups/

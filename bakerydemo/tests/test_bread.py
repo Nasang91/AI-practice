@@ -106,7 +106,7 @@ class BreadExtraDataTests(ExampleDataTestCase):
         for title, slug, published in EXTRA_BREADS:
             index.add_child(instance=BreadPage(
                 title=title, slug=slug, live=True,
-                first_published_at=timezone.make_aware(published, timezone.utc)))
+                first_published_at=timezone.make_aware(published, dt.timezone.utc)))
         rows = {}
         for page in [None, '1', '2', '3']:  # When: 쪽마다 연다(3은 범위 밖 → 마지막 쪽)
             with self.subTest(page=page):

@@ -27,8 +27,8 @@
     <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
 
     <!-- Font Awesome Icons -->
-    {% load wagtailfontawesome %}
-    {% fontawesome_css %}    
+    {# wagtailfontawesome 패키지가 넣던 것과 같은 주소 · 파일(Font Awesome 4.7)을 정적 파일로 옮겼다 #}
+    <link rel="stylesheet" href="{% static 'wagtailfontawesome/css/fontawesome.css' %}">
 
     <!-- Custom Fonts -->
     <link href="{% static 'css/font-alegreya.css' %}" rel="stylesheet">
