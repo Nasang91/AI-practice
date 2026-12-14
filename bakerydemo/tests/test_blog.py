@@ -1,4 +1,7 @@
 """keep.md 2. 블로그 — 한 줄 = 테스트 하나. 기대값은 tests/expected/blog.json(원본 출력)."""
+from bakerydemo.blog.models import BlogPage
+
+from .compat import unpublish
 from .fixtures import ExampleDataTestCase
 from .page import Screen
 
@@ -86,3 +89,53 @@ class BlogTests(ExampleDataTestCase):
                                         'tag_links': [link for link in screen.links('main') if TAG in link[1]],
                                         'images': screen.image_count('main')}
         self.expect('post_detail', detail)
+
+
+class BlogMoreTests(ExampleDataTestCase):
+    """체크리스트에만 있던 블로그 기능. 기대값은 tests/expected/blog_more.json(원본 출력)."""
+    expected_file = 'blog_more'
+
+    def _state(self):
+        screen = self.screen('/blog/')
+        return {'titles': [card['lines'][0] for card in screen.link_blocks('main', POST)],
+                'tags': [text for text, href in screen.links('main') if TAG in href]}
+
+    def _tag_posts(self, tag):
+        response = self.client.get(f'/blog/tags/{tag}/', follow=True)
+        return sorted(card['lines'][0] for card in Screen(response.content.decode()).link_blocks('main', POST))
+
+    # 기능: 글이 하나도 없으면 안내 문구가 나온다 · F-BLOG-007 · T-BLOG-007-FUNC-001
+    # ❓ 예제 데이터에는 글이 있다. 시험 안에서 6편을 모두 비공개로 바꾼다.
+    def test_empty_blog_message(self):
+        for page in BlogPage.objects.live():  # Given: 글 6편을 모두 비공개로
+            page.unpublish()
+        lines = self.screen('/blog/').lines('main')  # When: 블로그 목록
+        self.assertTrue(any(line.startswith('Oh, snap.') for line in lines))  # Then: 안내 문구
+        self.assertEqual(self._state()['titles'], [])
+        self.expect('empty', lines)
+
+    # 기능: 비공개(draft) 글은 목록 · 태그에 안 나온다 · F-BLOG-008 · T-BLOG-008-FUNC-001
+    def test_draft_post_hidden(self):
+        before = self._state()
+        unpublish('/blog/wild-yeast/')  # Given: Tracking Wild Yeast를 비공개로
+        after = self._state()
+        yeast = self._tag_posts('yeast')
+        # Then: 목록 5편, yeast 태그 화면에서도 빠진다
+        self.assertEqual(len(after['titles']), 5)
+        self.assertNotIn('Tracking Wild Yeast', after['titles'] + yeast)
+        self.assertEqual(self.client.get('/blog/wild-yeast/').status_code, 404)
+        self.expect('draft', {'before': before, 'after': after, 'yeast_after': yeast})
+
+    # 기능: 글의 태그 ↔ 목록의 태그 칸 ↔ 태그 화면 · F-BLOG-009 · T-BLOG-009-INT-001
+    def test_new_tag_flows_to_list_and_tag_page(self):
+        post = BlogPage.objects.get(slug='bread-circuses')  # Given: 글에 새 태그 crust를 더한다
+        post.tags.add('crust')
+        post.save()
+        state = self._state()  # When: 목록과 태그 화면을 연다
+        crust = self._tag_posts('crust')
+        # Then: 목록 위 태그에 crust가 보이고, crust 화면에는 그 글만 나온다
+        self.assertIn('crust', state['tags'])
+        self.assertEqual(crust, ['Bread and Circuses'])
+        self.expect('new_tag', {'tags': state['tags'], 'crust_posts': crust,
+                                'detail_tags': [link for link in self.screen('/blog/bread-circuses/').links('main')
+                                                if TAG in link[1]]})

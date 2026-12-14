@@ -120,3 +120,28 @@ class BreadExtraDataTests(ExampleDataTestCase):
         self.assertEqual(len(rows['2']['order']), 1)
         self.assertEqual(len(set(rows['1']['order'] + rows['2']['order'])), COUNT_KEEP + len(EXTRA_BREADS))
         self.expect('paging_with_13_breads', rows)
+
+
+class BreadMoreTests(ExampleDataTestCase):
+    """체크리스트에만 있던 빵 기능. 기대값은 tests/expected/bread_more.json(원본 출력)."""
+    expected_file = 'bread_more'
+
+    # 기능: 원산지나 종류가 없으면 그 줄이 숨는다 · F-BREAD-003 · T-BREAD-003-FUNC-001~002
+    def test_missing_origin_or_type_hides_line(self):
+        rows = {}
+        for test_id, slug, field in [('T-BREAD-003-FUNC-001', 'anpan', 'origin'),
+                                     ('T-BREAD-003-FUNC-002', 'bagel', 'bread_type')]:
+            with self.subTest(test_id=test_id):
+                page = BreadPage.objects.get(slug=slug)  # Given: 빵 하나의 원산지(또는 종류)를 비운다
+                setattr(page, field, None)
+                page.save()
+                card = next(c for c in self.screen('/breads/').link_blocks('main', BREAD)
+                            if c['href'] == f'/breads/{slug}/')  # When: 목록 · 상세를 연다
+                detail = self.screen(f'/breads/{slug}/').lines('main')
+                label = 'Origin' if field == 'origin' else 'Type'
+                # Then: 그 줄만 사라지고 다른 줄은 남는다
+                self.assertFalse(any(line.startswith(label) for line in card['lines']))
+                self.assertTrue(any(line.startswith('Type' if label == 'Origin' else 'Origin')
+                                    for line in card['lines']))
+                rows[test_id] = {'card': card['lines'], 'detail': detail}
+        self.expect('missing_fields', rows)

@@ -1,0 +1,858 @@
+{
+  "about": {
+    "lines": [
+      "About",
+      "Welcome to the Wagtail Demo Site!",
+      "If you've gotten this far, congratulations - you're running an instance of a killer content management system written for and on top of Django, the framework for perfectionists with deadlines.",
+      "What does Wagtail get you that Django alone does not?",
+      "Focus on content creators/managers, rather than developers (but developer-friendly!)",
+      "\"Page-centric\" content modeling",
+      "Beautiful, modern, intuitive user interface optimized for content people",
+      "Super-powerful hierarchical content management (\"content trees\")",
+      "User- and group-based permissions system attached to content hierarchies",
+      "Flexible image resizing with a ton of image display helpers",
+      "Innovative \"StreamFields\" as an alternative to traditional \"anything goes\" rich text fields",
+      "Intuitive choosers for embedded Pages, Images, Documents and other content",
+      "Native integration with ElasticSearch to help you build powerful search features",
+      "Template tags to help create image renditions, smart links, and to navigate content trees",
+      "If you're new to Wagtail, there are two primary paths to learning:",
+      "The source code that powers this demo site",
+      "The official tutorial"
+    ],
+    "images": 1
+  },
+  "blocks": {
+    "lines": [
+      "Blocks",
+      "Heading Two",
+      "Heading Three",
+      "Heading Four",
+      "A bold paragraph.",
+      "Fresh loaf - Test Baker",
+      "Bread is life.",
+      "Mary Berry"
+    ],
+    "tags": {
+      "h2": [
+        "Heading Two"
+      ],
+      "h3": [
+        "Heading Three"
+      ],
+      "h4": [
+        "Heading Four"
+      ],
+      "blockquote": [
+        "Bread is life. Mary Berry"
+      ],
+      "figcaption": [
+        "Fresh loaf - Test Baker"
+      ]
+    },
+    "iframes": [
+      "https://www.youtube.com/embed/SGJFWirQ3ks"
+    ],
+    "figure_images": 1
+  },
+  "footer_by_page": {
+    "/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/anadama-bread/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/anpan/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/appam-hoppers/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/arepa/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/bagel/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/baguette-french-stick-french-bread/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/bammy/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/bazin/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/bhakri/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/black-bread/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/breads/bolani/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/locations/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/locations/new-york/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/locations/reykjavik/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/locations/london/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/locations/wellington/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/locations/hofn/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/locations/akranes/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/blog/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/blog/wild-yeast/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/blog/bread-circuses/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/blog/icelandic-baking/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/blog/joy-baking-soda/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/blog/sliced-bread/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/blog/desserts-benefits/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/gallery/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/contact-us/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/about/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    },
+    "/search/": {
+      "links": [
+        [
+          "",
+          "https://github.com/wagtail/wagtail"
+        ],
+        [
+          "",
+          "https://twitter.com/wagtailcms"
+        ],
+        [
+          "",
+          "https://wagtail.org/"
+        ]
+      ],
+      "lines": [
+        "Copyright The Wagtail Bakery, 2019. All rights reserved.",
+        "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+      ]
+    }
+  },
+  "gallery": {
+    "titles": [
+      "Breads 1",
+      "Breads 2",
+      "Breads 3",
+      "Breads 4",
+      "Breads 5",
+      "Breads 6",
+      "Yeast",
+      "Bedouins",
+      "Ølandshvedebrød",
+      "Soda Bread",
+      "Sandwich Bread"
+    ],
+    "lines": [
+      "Gallery",
+      "Some of our best-baked images, from around the world.",
+      "Breads 1",
+      "Breads 2",
+      "Breads 3",
+      "Breads 4",
+      "Breads 5",
+      "Breads 6",
+      "Yeast",
+      "Bedouins",
+      "Ølandshvedebrød",
+      "Soda Bread",
+      "Sandwich Bread"
+    ],
+    "without_collection_lines": [
+      "Gallery",
+      "Some of our best-baked images, from around the world."
+    ]
+  },
+  "not_found": {
+    "/nope/": {
+      "title": "Wagtail demo bakery",
+      "main_lines": [
+        "Page not found",
+        "Sorry, this page could not be found."
+      ]
+    },
+    "/breads/no-such-bread/": {
+      "title": "Wagtail demo bakery",
+      "main_lines": [
+        "Page not found",
+        "Sorry, this page could not be found."
+      ]
+    },
+    "/blog/no-such-post/": {
+      "title": "Wagtail demo bakery",
+      "main_lines": [
+        "Page not found",
+        "Sorry, this page could not be found."
+      ]
+    }
+  },
+  "title_description": {
+    "/": {
+      "title": "Wagtail demo bakery Home",
+      "description": ""
+    },
+    "/breads/": {
+      "title": "Wagtail demo bakery Breads",
+      "description": ""
+    },
+    "/breads/anadama-bread/": {
+      "title": "Wagtail demo bakery Anadama",
+      "description": ""
+    },
+    "/breads/anpan/": {
+      "title": "Wagtail demo bakery Anpan",
+      "description": ""
+    },
+    "/breads/appam-hoppers/": {
+      "title": "Wagtail demo bakery Appam",
+      "description": ""
+    },
+    "/breads/arepa/": {
+      "title": "Wagtail demo bakery Arepa",
+      "description": ""
+    },
+    "/breads/bagel/": {
+      "title": "Wagtail demo bakery Bagel",
+      "description": ""
+    },
+    "/breads/baguette-french-stick-french-bread/": {
+      "title": "Wagtail demo bakery Baguette",
+      "description": ""
+    },
+    "/breads/bammy/": {
+      "title": "Wagtail demo bakery Bammy",
+      "description": ""
+    },
+    "/breads/bazin/": {
+      "title": "Wagtail demo bakery Bazin",
+      "description": ""
+    },
+    "/breads/bhakri/": {
+      "title": "Wagtail demo bakery Bhakri",
+      "description": ""
+    },
+    "/breads/black-bread/": {
+      "title": "Wagtail demo bakery Black bread",
+      "description": ""
+    },
+    "/breads/bolani/": {
+      "title": "Wagtail demo bakery Bolani",
+      "description": ""
+    },
+    "/locations/": {
+      "title": "Wagtail demo bakery Locations",
+      "description": ""
+    },
+    "/locations/new-york/": {
+      "title": "Wagtail demo bakery Hof",
+      "description": ""
+    },
+    "/locations/reykjavik/": {
+      "title": "Wagtail demo bakery Reykjavik",
+      "description": ""
+    },
+    "/locations/london/": {
+      "title": "Wagtail demo bakery Vik",
+      "description": ""
+    },
+    "/locations/wellington/": {
+      "title": "Wagtail demo bakery Selfoss",
+      "description": ""
+    },
+    "/locations/hofn/": {
+      "title": "Wagtail demo bakery Höfn",
+      "description": ""
+    },
+    "/locations/akranes/": {
+      "title": "Wagtail demo bakery Akranes",
+      "description": ""
+    },
+    "/blog/": {
+      "title": "Wagtail demo bakery Wagtail Bakeries Blog",
+      "description": ""
+    },
+    "/blog/wild-yeast/": {
+      "title": "Wagtail demo bakery Tracking Wild Yeast",
+      "description": ""
+    },
+    "/blog/bread-circuses/": {
+      "title": "Wagtail demo bakery Bread and Circuses",
+      "description": ""
+    },
+    "/blog/icelandic-baking/": {
+      "title": "Wagtail demo bakery The Great Icelandic Baking Show",
+      "description": ""
+    },
+    "/blog/joy-baking-soda/": {
+      "title": "Wagtail demo bakery The Joy of (Baking) Soda",
+      "description": ""
+    },
+    "/blog/sliced-bread/": {
+      "title": "Wagtail demo bakery The Greatest Thing Since Sliced Bread",
+      "description": ""
+    },
+    "/blog/desserts-benefits/": {
+      "title": "Wagtail demo bakery Desserts with Benefits",
+      "description": ""
+    },
+    "/gallery/": {
+      "title": "Wagtail demo bakery Gallery",
+      "description": ""
+    },
+    "/contact-us/": {
+      "title": "Wagtail demo bakery Contact Us",
+      "description": ""
+    },
+    "/about/": {
+      "title": "Wagtail demo bakery About",
+      "description": ""
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "blank_query": {
+    "status": 500,
+    "lines": null
+  },
+  "case_quotes_accents": {
+    "YEAST": {
+      "lines": [
+        "Search results",
+        "You searched for “YEAST”",
+        "Blog post: Tracking Wild Yeast"
+      ],
+      "links": [
+        [
+          "Tracking Wild Yeast",
+          "/blog/wild-yeast/"
+        ]
+      ]
+    },
+    "Yeast": {
+      "lines": [
+        "Search results",
+        "You searched for “Yeast”",
+        "Blog post: Tracking Wild Yeast"
+      ],
+      "links": [
+        [
+          "Tracking Wild Yeast",
+          "/blog/wild-yeast/"
+        ]
+      ]
+    },
+    "\"yeast\"": {
+      "lines": [
+        "Search results",
+        "You searched for “\"yeast\"”",
+        "Blog post: Tracking Wild Yeast"
+      ],
+      "links": [
+        [
+          "Tracking Wild Yeast",
+          "/blog/wild-yeast/"
+        ]
+      ]
+    },
+    "Höfn": {
+      "lines": [
+        "Search results",
+        "You searched for “Höfn”",
+        "Location: Höfn"
+      ],
+      "links": [
+        [
+          "Höfn",
+          "/locations/hofn/"
+        ]
+      ]
+    },
+    "HÖFN": {
+      "lines": [
+        "Search results",
+        "You searched for “HÖFN”",
+        "Location: Höfn"
+      ],
+      "links": [
+        [
+          "Höfn",
+          "/locations/hofn/"
+        ]
+      ]
+    }
+  },
+  "edit_updates_index": {
+    "lines": [
+      "Search results",
+      "You searched for “pumpernickelzebra”",
+      "Bread Anpan Pumpernickelzebra"
+    ],
+    "links": [
+      [
+        "Anpan Pumpernickelzebra",
+        "/breads/anpan/"
+      ]
+    ]
+  },
+  "multiple_words": {
+    "bread bagel": {
+      "lines": [
+        "Search results",
+        "No results found"
+      ],
+      "links": []
+    },
+    "wild yeast": {
+      "lines": [
+        "Search results",
+        "You searched for “wild yeast”",
+        "Blog post: Tracking Wild Yeast"
+      ],
+      "links": [
+        [
+          "Tracking Wild Yeast",
+          "/blog/wild-yeast/"
+        ]
+      ]
+    }
+  },
+  "paging": {
+    "(없음)": {
+      "count": 10,
+      "titles": [
+        "Bread Sourdoughpaging 01",
+        "Bread Sourdoughpaging 02",
+        "Bread Sourdoughpaging 03",
+        "Bread Sourdoughpaging 04",
+        "Bread Sourdoughpaging 05",
+        "Bread Sourdoughpaging 06",
+        "Bread Sourdoughpaging 07",
+        "Bread Sourdoughpaging 08",
+        "Bread Sourdoughpaging 09",
+        "Bread Sourdoughpaging 10"
+      ]
+    },
+    "2": {
+      "count": 2,
+      "titles": [
+        "Bread Sourdoughpaging 11",
+        "Bread Sourdoughpaging 12"
+      ]
+    },
+    "x": {
+      "count": 10,
+      "titles": [
+        "Bread Sourdoughpaging 01",
+        "Bread Sourdoughpaging 02",
+        "Bread Sourdoughpaging 03",
+        "Bread Sourdoughpaging 04",
+        "Bread Sourdoughpaging 05",
+        "Bread Sourdoughpaging 06",
+        "Bread Sourdoughpaging 07",
+        "Bread Sourdoughpaging 08",
+        "Bread Sourdoughpaging 09",
+        "Bread Sourdoughpaging 10"
+      ]
+    },
+    "99": {
+      "count": 2,
+      "titles": [
+        "Bread Sourdoughpaging 11",
+        "Bread Sourdoughpaging 12"
+      ]
+    }
+  },
+  "history": {
+    "before": {
+      "anpan": 0,
+      "chocolate": 2
+    },
+    "after": {
+      "anpan": 2,
+      "chocolate": 3
+    }
+  },
+  "unpublished_post": {
+    "before": {
+      "lines": [
+        "Search results",
+        "You searched for “yeast”",
+        "Blog post: Tracking Wild Yeast"
+      ],
+      "links": [
+        [
+          "Tracking Wild Yeast",
+          "/blog/wild-yeast/"
+        ]
+      ]
+    },
+    "after": {
+      "lines": [
+        "Search results",
+        "No results found"
+      ],
+      "links": []
+    }
+  }
+}

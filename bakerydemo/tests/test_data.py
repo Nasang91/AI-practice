@@ -7,6 +7,10 @@ from collections import Counter
 from django.conf import settings
 from django.core.files.storage import default_storage
 
+from bakerydemo.blog.models import BlogPage
+from bakerydemo.breads.models import BreadPage
+from bakerydemo.locations.models import LocationPage
+
 from .compat import FormSubmission, Tag
 from .fixtures import ExampleDataTestCase
 
@@ -73,3 +77,55 @@ class DataTests(ExampleDataTestCase):
         self.expect('counts_and_footer', {'submissions': submissions, 'tags': tags,
                                           'tag_names': sorted(Tag.objects.values_list('name', flat=True)),
                                           'footer_lines': footer})
+
+
+POSTS_KEEP = {  # F-DATA-003 · 체크리스트 0절: 제목 → (날짜, 태그, 저자)
+    'The Great Icelandic Baking Show': ('2019-03-21', ['fermentation', 'grain'], ["Lightnin' Hopkins"]),
+    'Tracking Wild Yeast': ('2019-01-12', ['fermentation', 'yeast'], ['Roberta Johnson']),
+}
+ANPAN_KEEP = ('Japan', 'Sweet bun')  # F-DATA-004 · 체크리스트 0절 예
+LOCATIONS_KEEP, HOURS_PER_LOCATION_KEEP = 6, 7  # F-DATA-005: 매장 6 × 7행
+REYKJAVIK_SUNDAY_KEEP = ('SUN', None, None, True)  # F-DATA-005 · 체크리스트 0절: 일요일 휴무, 시각 없음
+
+
+class DataMoreTests(ExampleDataTestCase):
+    """체크리스트에만 있던 데이터 기능 — 저장된 행을 읽는다. 기대값은 tests/expected/data_more.json(원본 출력)."""
+    expected_file = 'data_more'
+
+    # 기능: 블로그 글의 태그 · 저자 · 날짜가 그대로다 · F-DATA-003 · T-DATA-003-FUNC-001
+    def test_blog_tags_authors_dates(self):
+        rows = {}
+        for post in BlogPage.objects.order_by('path'):
+            rows[post.title] = (str(post.date_published), sorted(post.tags.names()),
+                                [f'{r.people.first_name} {r.people.last_name}'
+                                 for r in post.blog_person_relationship.order_by('sort_order')])
+        for title, keep in POSTS_KEEP.items():
+            with self.subTest(post=title):
+                self.assertEqual((rows[title][0], rows[title][1]), keep[:2])
+                self.assertEqual(sorted(rows[title][2]), keep[2])
+        self.assertEqual(len(rows), 6)
+        self.expect('posts', rows)
+
+    # 기능: 빵의 원산지 · 종류 · 재료가 그대로다 · F-DATA-004 · T-DATA-004-FUNC-001
+    def test_bread_origin_type_ingredients(self):
+        rows = {bread.title: (bread.origin.title if bread.origin else None,
+                              bread.bread_type.title if bread.bread_type else None,
+                              sorted(bread.ingredients.values_list('name', flat=True)))
+                for bread in BreadPage.objects.order_by('path')}
+        self.assertEqual(rows['Anpan'][:2], ANPAN_KEEP)
+        self.assertEqual(len(rows), 11)
+        self.expect('breads', rows)
+
+    # 기능: 매장의 주소 · 좌표 · 영업시간이 그대로다 · F-DATA-005 · T-DATA-005-FUNC-001
+    def test_location_address_coords_hours(self):
+        rows = {}
+        for location in LocationPage.objects.order_by('path'):
+            hours = [(h.day, h.opening_time.strftime('%H:%M') if h.opening_time else None,
+                      h.closing_time.strftime('%H:%M') if h.closing_time else None, h.closed)
+                     for h in location.hours_of_operation.order_by('sort_order')]
+            with self.subTest(location=location.title):
+                self.assertEqual(len(hours), HOURS_PER_LOCATION_KEEP)
+            rows[location.title] = {'address': location.address, 'lat_long': location.lat_long, 'hours': hours}
+        self.assertEqual(len(rows), LOCATIONS_KEEP)
+        self.assertIn(REYKJAVIK_SUNDAY_KEEP, [tuple(h) for h in rows['Reykjavik']['hours']])
+        self.expect('locations', rows)

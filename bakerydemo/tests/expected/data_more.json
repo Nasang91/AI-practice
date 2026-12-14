@@ -1,0 +1,413 @@
+{
+  "posts": {
+    "Tracking Wild Yeast": [
+      "2019-01-12",
+      [
+        "fermentation",
+        "yeast"
+      ],
+      [
+        "Roberta Johnson"
+      ]
+    ],
+    "Bread and Circuses": [
+      "2019-02-14",
+      [
+        "fire",
+        "yeast"
+      ],
+      [
+        "Olivia Ava"
+      ]
+    ],
+    "The Great Icelandic Baking Show": [
+      "2019-03-21",
+      [
+        "fermentation",
+        "grain"
+      ],
+      [
+        "Lightnin' Hopkins"
+      ]
+    ],
+    "The Joy of (Baking) Soda": [
+      "2019-02-08",
+      [
+        "grain",
+        "soda",
+        "yeast"
+      ],
+      [
+        "Lightnin' Hopkins",
+        "Roberta Johnson"
+      ]
+    ],
+    "The Greatest Thing Since Sliced Bread": [
+      "2019-02-02",
+      [
+        "baking",
+        "sandwich"
+      ],
+      [
+        "Roberta Johnson",
+        "Lightnin' Hopkins"
+      ]
+    ],
+    "Desserts with Benefits": [
+      "2019-02-24",
+      [
+        "dessert"
+      ],
+      [
+        "Olivia Ava"
+      ]
+    ]
+  },
+  "breads": {
+    "Anadama": [
+      "United States (New England)",
+      "Yeast bread",
+      []
+    ],
+    "Anpan": [
+      "Japan",
+      "Sweet bun",
+      []
+    ],
+    "Appam": [
+      "India (Kerala)\nSri Lanka",
+      "Varies widely",
+      []
+    ],
+    "Arepa": [
+      "South America (Northern)",
+      "Cornbread",
+      []
+    ],
+    "Bagel": [
+      "Polish/Ashkenazi Jewish",
+      "Yeast bread",
+      []
+    ],
+    "Baguette": [
+      "France",
+      "Yeast bread",
+      []
+    ],
+    "Bammy": [
+      "Jamaica",
+      "Flatbread",
+      []
+    ],
+    "Bazin": [
+      "Libya",
+      "Unleavened bread",
+      []
+    ],
+    "Bhakri": [
+      "India\nPakistan",
+      "Unleavened Flatbread",
+      []
+    ],
+    "Black bread": [
+      "Scandinavia",
+      "Rye bread",
+      []
+    ],
+    "Bolani": [
+      "Afghanistan",
+      "Flatbread",
+      []
+    ]
+  },
+  "locations": {
+    "Hof": {
+      "address": "Hof 2,\r\nLækjarhús,\r\n785 Öræfi,\r\nIceland",
+      "lat_long": "63.9095213,-16.7093877",
+      "hours": [
+        [
+          "MON",
+          "08:00",
+          "18:00",
+          false
+        ],
+        [
+          "TUES",
+          "08:00",
+          "20:00",
+          false
+        ],
+        [
+          "WED",
+          "08:00",
+          "20:00",
+          false
+        ],
+        [
+          "THUR",
+          "08:00",
+          "17:00",
+          false
+        ],
+        [
+          "FRI",
+          "08:00",
+          "17:00",
+          false
+        ],
+        [
+          "SAT",
+          null,
+          null,
+          true
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ]
+    },
+    "Reykjavik": {
+      "address": "Laugavegur 36,\r\n101 Reykjavík,\r\nIceland",
+      "lat_long": "64.144018, -21.950953",
+      "hours": [
+        [
+          "MON",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "TUES",
+          "09:00",
+          "20:00",
+          false
+        ],
+        [
+          "WED",
+          "06:00",
+          "18:00",
+          false
+        ],
+        [
+          "THUR",
+          "09:00",
+          "22:00",
+          false
+        ],
+        [
+          "FRI",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "SAT",
+          "09:00",
+          "13:00",
+          false
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ]
+    },
+    "Vik": {
+      "address": "Klettsvegi 1,\r\n870 Vík,\r\nIceland",
+      "lat_long": "63.419061,-19.0064982",
+      "hours": [
+        [
+          "MON",
+          "06:00",
+          "20:00",
+          false
+        ],
+        [
+          "TUES",
+          "05:00",
+          "21:00",
+          false
+        ],
+        [
+          "WED",
+          "08:00",
+          "18:00",
+          false
+        ],
+        [
+          "THUR",
+          "07:00",
+          "19:00",
+          false
+        ],
+        [
+          "FRI",
+          null,
+          null,
+          true
+        ],
+        [
+          "SAT",
+          "07:00",
+          "19:00",
+          false
+        ],
+        [
+          "SUN",
+          "09:00",
+          "12:00",
+          false
+        ]
+      ]
+    },
+    "Selfoss": {
+      "address": "Eyravegur,\r\n800 Selfoss,\r\nIceland",
+      "lat_long": "63.9375899, -21.0419085",
+      "hours": [
+        [
+          "MON",
+          "08:00",
+          "18:00",
+          false
+        ],
+        [
+          "TUES",
+          null,
+          null,
+          true
+        ],
+        [
+          "WED",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "THUR",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "FRI",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "SAT",
+          "07:00",
+          "13:00",
+          false
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ]
+    },
+    "Höfn": {
+      "address": "Hafnarbraut,\r\n780 Höfn í Hornafirði,\r\nIceland",
+      "lat_long": "64.2518583,-15.2037097",
+      "hours": [
+        [
+          "MON",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "TUES",
+          "09:00",
+          "20:00",
+          false
+        ],
+        [
+          "WED",
+          "06:00",
+          "18:00",
+          false
+        ],
+        [
+          "THUR",
+          "09:00",
+          "22:00",
+          false
+        ],
+        [
+          "FRI",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "SAT",
+          "09:00",
+          "13:00",
+          false
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ]
+    },
+    "Akranes": {
+      "address": "Skagabraut 43,\r\n300 Akranes,\r\nIceland",
+      "lat_long": "64.3214253,-22.0674947",
+      "hours": [
+        [
+          "MON",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "TUES",
+          "09:00",
+          "20:00",
+          false
+        ],
+        [
+          "WED",
+          "06:00",
+          "18:00",
+          false
+        ],
+        [
+          "THUR",
+          "09:00",
+          "22:00",
+          false
+        ],
+        [
+          "FRI",
+          "09:00",
+          "18:00",
+          false
+        ],
+        [
+          "SAT",
+          "09:00",
+          "13:00",
+          false
+        ],
+        [
+          "SUN",
+          null,
+          null,
+          true
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "record_and_mail": {
+    "stored": {
+      "subject": "Hello",
+      "your_name": "Kim",
+      "your_email": "kim@example.com",
+      "purpose": "Question",
+      "body": "Do you bake rye bread?"
+    },
+    "mail_lines": [
+      "Subject: Hello",
+      "Your Name: Kim",
+      "Your Email: kim@example.com",
+      "Purpose: Question",
+      "Body: Do you bake rye bread?"
+    ]
+  }
+}

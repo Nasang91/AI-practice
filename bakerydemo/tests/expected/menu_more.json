@@ -1,0 +1,109 @@
+{
+  "dropdown": {
+    "menu_links": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Anpan",
+        "/breads/anpan/"
+      ],
+      [
+        "Bagel",
+        "/breads/bagel/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "dropdowns": [
+      [
+        "Anpan",
+        "Bagel"
+      ]
+    ]
+  },
+  "menu_links_open": {
+    "rows": {
+      "Breads": {
+        "href": "/breads/",
+        "active": [
+          "Breads"
+        ],
+        "first_line": [
+          "Breads"
+        ]
+      },
+      "Locations": {
+        "href": "/locations/",
+        "active": [
+          "Locations"
+        ],
+        "first_line": [
+          "Locations"
+        ]
+      },
+      "Blog": {
+        "href": "/blog/",
+        "active": [
+          "Blog"
+        ],
+        "first_line": [
+          "Blog"
+        ]
+      },
+      "Gallery": {
+        "href": "/gallery/",
+        "active": [
+          "Gallery"
+        ],
+        "first_line": [
+          "Gallery"
+        ]
+      },
+      "Contact Us": {
+        "href": "/contact-us/",
+        "active": [
+          "Contact Us"
+        ],
+        "first_line": [
+          "Contact Us"
+        ]
+      },
+      "About": {
+        "href": "/about/",
+        "active": [
+          "About"
+        ],
+        "first_line": [
+          "About"
+        ]
+      }
+    },
+    "without_about": [
+      "Breads",
+      "Locations",
+      "Blog",
+      "Gallery",
+      "Contact Us"
+    ]
+  }
+}

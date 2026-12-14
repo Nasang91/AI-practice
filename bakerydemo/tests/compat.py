@@ -24,6 +24,21 @@ def live_page_paths():
     return [p.url for p in Page.objects.live().filter(depth__gt=1).order_by('path')]
 
 
+def search_query_model():
+    """검색 기록(Query) 모델 — 2.16은 wagtail.search, 5.0+는 wagtail.contrib.search_promotions에 있다."""
+    try:
+        from wagtail.contrib.search_promotions.models import Query
+    except ImportError:
+        from wagtail.search.models import Query
+    return Query
+
+
+def query_hits(query_string):
+    """그 검색어의 조회 수 합계(없으면 0). Query.get이 앱과 같은 방식으로 검색어를 정규화한다."""
+    query = search_query_model().get(query_string)
+    return sum(day.hits for day in query.daily_hits.all())
+
+
 def unpublish(url_path_suffix):
     """주소가 이것으로 끝나는 페이지를 비공개로 바꾼다(시험 안에서만, 롤백된다)."""
     page = Page.objects.get(url_path__endswith=url_path_suffix)

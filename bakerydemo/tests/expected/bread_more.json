@@ -1,0 +1,28 @@
+{
+  "missing_fields": {
+    "T-BREAD-003-FUNC-001": {
+      "card": [
+        "Anpan",
+        "Type Sweet bun"
+      ],
+      "detail": [
+        "Anpan",
+        "Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class.",
+        "Type",
+        "Sweet bun"
+      ]
+    },
+    "T-BREAD-003-FUNC-002": {
+      "card": [
+        "Bagel",
+        "Origin Polish/Ashkenazi Jewish"
+      ],
+      "detail": [
+        "Bagel",
+        "Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century.",
+        "Origin",
+        "Polish/Ashkenazi Jewish"
+      ]
+    }
+  }
+}

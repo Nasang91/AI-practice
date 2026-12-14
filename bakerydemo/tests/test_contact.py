@@ -87,3 +87,23 @@ class ContactTests(ExampleDataTestCase):
         for key, value in MAIL_KEEP.items():
             self.assertEqual(sent[key], value)
         self.expect('mail', sent)
+
+
+class ContactMoreTests(ExampleDataTestCase):
+    """체크리스트에만 있던 문의 기능. 기대값은 tests/expected/contact_more.json(원본 출력)."""
+    expected_file = 'contact_more'
+
+    # 기능: 문의 제출 ↔ 제출 기록 ↔ 메일 — 한 번의 올바른 제출이 기록 1 + 메일 1을 낳고 내용이 같다 · F-CONTACT-007 · T-CONTACT-007-INT-001
+    def test_one_submit_one_record_one_mail(self):
+        before = FormSubmission.objects.count()
+        self.client.post(URL, VALID)  # When: 올바르게 한 번 보낸다
+        stored = submission_values(FormSubmission.objects.order_by('-id').first())
+        self.assertEqual(FormSubmission.objects.count(), before + 1)  # Then: 기록 1 · 메일 1
+        self.assertEqual(len(mail.outbox), 1)
+        body = mail.outbox[0].body
+        for key, value in VALID.items():  # 메일 본문에 저장된 값이 모두 들어 있다
+            with self.subTest(field=key):
+                self.assertEqual(stored[key], value)
+                self.assertIn(value, body)
+        self.expect('record_and_mail', {'stored': stored,
+                                        'mail_lines': [line.strip() for line in body.splitlines() if line.strip()]})

@@ -1,0 +1,82 @@
+{
+  "draft": {
+    "before": {
+      "titles": [
+        "The Great Icelandic Baking Show",
+        "Desserts with Benefits",
+        "Bread and Circuses",
+        "The Joy of (Baking) Soda",
+        "The Greatest Thing Since Sliced Bread",
+        "Tracking Wild Yeast"
+      ],
+      "tags": [
+        "baking",
+        "dessert",
+        "fermentation",
+        "fire",
+        "grain",
+        "sandwich",
+        "soda",
+        "yeast"
+      ]
+    },
+    "after": {
+      "titles": [
+        "The Great Icelandic Baking Show",
+        "Desserts with Benefits",
+        "Bread and Circuses",
+        "The Joy of (Baking) Soda",
+        "The Greatest Thing Since Sliced Bread"
+      ],
+      "tags": [
+        "baking",
+        "dessert",
+        "fermentation",
+        "fire",
+        "grain",
+        "sandwich",
+        "soda",
+        "yeast"
+      ]
+    },
+    "yeast_after": [
+      "Bread and Circuses",
+      "The Joy of (Baking) Soda"
+    ]
+  },
+  "empty": [
+    "Blog",
+    "Welcome to our blog",
+    "Oh, snap. Looks like we were too busy baking to write any blog posts. Sorry."
+  ],
+  "new_tag": {
+    "tags": [
+      "baking",
+      "crust",
+      "dessert",
+      "fermentation",
+      "fire",
+      "grain",
+      "sandwich",
+      "soda",
+      "yeast"
+    ],
+    "crust_posts": [
+      "Bread and Circuses"
+    ],
+    "detail_tags": [
+      [
+        "yeast",
+        "/blog/tags/yeast"
+      ],
+      [
+        "fire",
+        "/blog/tags/fire"
+      ],
+      [
+        "crust",
+        "/blog/tags/crust"
+      ]
+    ]
+  }
+}

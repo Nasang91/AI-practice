@@ -3,6 +3,7 @@ from collections import deque
 
 from django.contrib.staticfiles import finders
 
+from .compat import Page
 from .fixtures import ExampleDataTestCase
 
 MENU_KEEP = [  # keep.md 1-2 줄 끝의 값
@@ -94,3 +95,46 @@ class MenuTests(ExampleDataTestCase):
                 yield c
             else:
                 yield from MenuTests._texts(c)
+
+
+class MenuMoreTests(ExampleDataTestCase):
+    """체크리스트에만 있던 메뉴 기능. 기대값은 tests/expected/menu_more.json(원본 출력)."""
+    expected_file = 'menu_more'
+
+    # 기능: 하위 메뉴가 있는 항목은 드롭다운으로 자식을 보여 준다 · F-MENU-007 · T-MENU-007-FUNC-001
+    # ❓ 예제 데이터에는 자식 메뉴가 없다. 시험 안에서 빵 두 개를 메뉴에 넣어(show_in_menus) 만든다.
+    def test_dropdown_children(self):
+        before = self.screen('/').links('menu')
+        for slug in ['anpan', 'bagel']:  # Given: Breads 아래 두 빵을 메뉴에 넣는다
+            page = Page.objects.get(slug=slug)
+            page.show_in_menus = True
+            page.save()
+        screen = self.screen('/')  # When: 홈을 연다
+        menu = screen.links('menu')
+        dropdowns = [[self._text(n) for n in ul.walk() if n.tag == 'a']
+                     for ul in screen.nodes('ul', 'menu') if 'dropdown-menu' in ul.classes()]
+        # Then: Breads 항목 아래 드롭다운에 두 빵이 나오고, 위 메뉴 6개 순서는 그대로다
+        self.assertEqual([text for text, _ in before], MENU_KEEP)
+        self.assertEqual([sorted(items) for items in dropdowns], [['Anpan', 'Bagel']])
+        self.assertIn(['Anpan', '/breads/anpan/'], menu)
+        self.expect('dropdown', {'menu_links': menu, 'dropdowns': dropdowns})
+
+    # 기능: 메뉴 노출 ↔ 홈의 자식 · show_in_menus ↔ 주소 — 메뉴 링크가 실제 페이지(200)로 열린다 · F-MENU-008 · T-MENU-008-INT-001~002
+    def test_menu_links_open(self):
+        rows = {}
+        for text, href in self.screen('/').links('menu'):  # Given: 홈의 위 메뉴
+            with self.subTest(item=text):
+                screen = self.screen(href)  # When: 링크를 따라간다 · Then: 200, 그 섹션이 강조된다
+                rows[text] = {'href': href, 'active': screen.active_menu(), 'first_line': screen.lines('main')[:1]}
+                self.assertEqual(screen.active_menu(), [text])
+        about = Page.objects.get(slug='about')  # Given: About을 메뉴에서 뺀다(T-MENU-008-INT-002)
+        about.show_in_menus = False
+        about.save()
+        without_about = [text for text, _ in self.screen('/').links('menu')]
+        self.assertEqual(without_about, MENU_KEEP[:-1])  # Then: 메뉴에서 빠진다
+        self.expect('menu_links_open', {'rows': rows, 'without_about': without_about})
+
+    @staticmethod
+    def _text(node):
+        from .page import node_text
+        return node_text(node)
