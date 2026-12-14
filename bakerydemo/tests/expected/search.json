@@ -1,0 +1,188 @@
+{
+  "header_search": {
+    "action": "/search",
+    "method": "get",
+    "field": [
+      "q"
+    ],
+    "redirects": [
+      [
+        "/search/?q=yeast",
+        301
+      ]
+    ],
+    "result_lines": [
+      "Search results",
+      "You searched for “yeast”",
+      "Blog post: Tracking Wild Yeast"
+    ]
+  },
+  "messages": {
+    "zzzz": {
+      "lines": [
+        "Search results",
+        "No results found"
+      ],
+      "links": []
+    },
+    "(빈 값)": {
+      "lines": [
+        "Search results",
+        "You didn’t search for anything!"
+      ],
+      "links": []
+    }
+  },
+  "live_only": {
+    "before": {
+      "lines": [
+        "Search results",
+        "You searched for “anpan”",
+        "Bread Anpan"
+      ],
+      "links": [
+        [
+          "Anpan",
+          "/breads/anpan/"
+        ]
+      ]
+    },
+    "after_unpublish": {
+      "lines": [
+        "Search results",
+        "No results found"
+      ],
+      "links": []
+    }
+  },
+  "results": {
+    "anpan": {
+      "lines": [
+        "Search results",
+        "You searched for “anpan”",
+        "Bread Anpan"
+      ],
+      "links": [
+        [
+          "Anpan",
+          "/breads/anpan/"
+        ]
+      ]
+    },
+    "yeast": {
+      "lines": [
+        "Search results",
+        "You searched for “yeast”",
+        "Blog post: Tracking Wild Yeast"
+      ],
+      "links": [
+        [
+          "Tracking Wild Yeast",
+          "/blog/wild-yeast/"
+        ]
+      ]
+    },
+    "reykjavik": {
+      "lines": [
+        "Search results",
+        "You searched for “reykjavik”",
+        "Location: Reykjavik"
+      ],
+      "links": [
+        [
+          "Reykjavik",
+          "/locations/reykjavik/"
+        ]
+      ]
+    },
+    "bread": {
+      "lines": [
+        "Search results",
+        "You searched for “bread”",
+        "Bread Bagel",
+        "Bread Black bread",
+        "Blog post: Bread and Circuses",
+        "Blog post: The Great Icelandic Baking Show",
+        "Blog post: The Joy of (Baking) Soda",
+        "Blog post: The Greatest Thing Since Sliced Bread"
+      ],
+      "links": [
+        [
+          "Bagel",
+          "/breads/bagel/"
+        ],
+        [
+          "Black bread",
+          "/breads/black-bread/"
+        ],
+        [
+          "Bread and Circuses",
+          "/blog/bread-circuses/"
+        ],
+        [
+          "The Great Icelandic Baking Show",
+          "/blog/icelandic-baking/"
+        ],
+        [
+          "The Joy of (Baking) Soda",
+          "/blog/joy-baking-soda/"
+        ],
+        [
+          "The Greatest Thing Since Sliced Bread",
+          "/blog/sliced-bread/"
+        ]
+      ]
+    },
+    "BREAD": {
+      "lines": [
+        "Search results",
+        "You searched for “BREAD”",
+        "Bread Bagel",
+        "Bread Black bread",
+        "Blog post: Bread and Circuses",
+        "Blog post: The Great Icelandic Baking Show",
+        "Blog post: The Joy of (Baking) Soda",
+        "Blog post: The Greatest Thing Since Sliced Bread"
+      ],
+      "links": [
+        [
+          "Bagel",
+          "/breads/bagel/"
+        ],
+        [
+          "Black bread",
+          "/breads/black-bread/"
+        ],
+        [
+          "Bread and Circuses",
+          "/blog/bread-circuses/"
+        ],
+        [
+          "The Great Icelandic Baking Show",
+          "/blog/icelandic-baking/"
+        ],
+        [
+          "The Joy of (Baking) Soda",
+          "/blog/joy-baking-soda/"
+        ],
+        [
+          "The Greatest Thing Since Sliced Bread",
+          "/blog/sliced-bread/"
+        ]
+      ]
+    },
+    "Höfn": {
+      "lines": [
+        "Search results",
+        "You searched for “Höfn”",
+        "Location: Höfn"
+      ],
+      "links": [
+        [
+          "Höfn",
+          "/locations/hofn/"
+        ]
+      ]
+    }
+  }
+}

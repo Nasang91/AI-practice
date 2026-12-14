@@ -1,0 +1,155 @@
+{
+  "form_lines": [
+    "Subject",
+    "*",
+    "Your Name",
+    "*",
+    "Your Email",
+    "*",
+    "Purpose",
+    "*",
+    "Comment",
+    "Question",
+    "Feedback",
+    "Body",
+    "*",
+    "What's on your mind?"
+  ],
+  "invalid_rows": {
+    "T-CONTACT-003-FUNC-001": {
+      "case": "빈 Subject",
+      "status": 200,
+      "form_lines": [
+        "This field is required.",
+        "Subject",
+        "*",
+        "Your Name",
+        "*",
+        "Your Email",
+        "*",
+        "Purpose",
+        "*",
+        "Comment",
+        "Question",
+        "Feedback",
+        "Body",
+        "*",
+        "Do you bake rye bread?",
+        "What's on your mind?"
+      ]
+    },
+    "T-CONTACT-003-FUNC-002": {
+      "case": "잘못된 이메일",
+      "status": 200,
+      "form_lines": [
+        "Subject",
+        "*",
+        "Your Name",
+        "*",
+        "Your Email",
+        "*",
+        "Purpose",
+        "*",
+        "Comment",
+        "Question",
+        "Feedback",
+        "Body",
+        "*",
+        "Do you bake rye bread?",
+        "What's on your mind?"
+      ]
+    },
+    "T-CONTACT-003-FUNC-003": {
+      "case": "빈 Body",
+      "status": 200,
+      "form_lines": [
+        "Subject",
+        "*",
+        "Your Name",
+        "*",
+        "Your Email",
+        "*",
+        "Purpose",
+        "*",
+        "Comment",
+        "Question",
+        "Feedback",
+        "Body",
+        "*",
+        "What's on your mind?"
+      ]
+    },
+    "T-CONTACT-003-FUNC-004": {
+      "case": "목록에 없는 Purpose",
+      "status": 200,
+      "form_lines": [
+        "Subject",
+        "*",
+        "Your Name",
+        "*",
+        "Your Email",
+        "*",
+        "Purpose",
+        "*",
+        "Comment",
+        "Question",
+        "Feedback",
+        "Body",
+        "*",
+        "Do you bake rye bread?",
+        "What's on your mind?"
+      ]
+    },
+    "T-CONTACT-003-FUNC-005": {
+      "case": "모든 칸 빈 값",
+      "status": 200,
+      "form_lines": [
+        "This field is required.",
+        "Subject",
+        "*",
+        "Your Name",
+        "*",
+        "Your Email",
+        "*",
+        "Purpose",
+        "*",
+        "Comment",
+        "Question",
+        "Feedback",
+        "Body",
+        "*",
+        "What's on your mind?"
+      ]
+    }
+  },
+  "mail": {
+    "to": [
+      "us@example.com"
+    ],
+    "from": "you@example.com",
+    "subject": "Contact message from Wagtail Demo site",
+    "body_lines": [
+      "Subject: Hello",
+      "Your Name: Kim",
+      "Your Email: kim@example.com",
+      "Purpose: Question",
+      "Body: Do you bake rye bread?"
+    ]
+  },
+  "stored": {
+    "before": 1,
+    "after": 2,
+    "values": {
+      "subject": "Hello",
+      "your_name": "Kim",
+      "your_email": "kim@example.com",
+      "purpose": "Question",
+      "body": "Do you bake rye bread?"
+    }
+  },
+  "thanks_lines": [
+    "Contact Us",
+    "Thanks!",
+    "We've received your message and will get back to you shortly."
+  ]
+}
