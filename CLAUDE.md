@@ -15,7 +15,7 @@
 | 서버 | `.venv/bin/python manage.py runserver 8040` → http://127.0.0.1:8040/ (0.0.0.0에 띄우지 않는다) |
 | DB · 미디어 | `bakerydemodb`(SQLite, 예제 데이터) · `bakerydemo/media/`. 테스트는 별도 테스트 DB를 쓴다 |
 | 설정 | `bakerydemo.settings.dev`(기본). 메일은 콘솔 출력(`settings/dev.py:5`) |
-| git | 브랜치 `main`, 원본 커밋 `e6ce35a`(태그 `legacy-start`), 원격 `origin` = Nasang91/AI-practice |
+| git | 브랜치 `main` 하나만 쓴다, 원본 커밋 `e6ce35a`(태그 `legacy-start`), 원격 `origin` = Nasang91/AI-practice |
 | 외부 연결 | PyPI · GitHub · 공식 문서만. Google Maps 키는 설정에 이미 있다(`settings/base.py:176`) — 새 키를 만들지 않는다 |
 
 - 이 폴더 밖에 파일을 만들지 않는다(임시 파일은 세션 scratchpad). 새 Python 버전 · 패키지 설치는 사람에게 묻고 한다.
@@ -104,6 +104,7 @@ harness/                            ← 5~6단계: check_ids.py · select_tests.
 - 테스트 파일 · `notes/FEATURE_CHECKLIST.md`의 기대 결과는 테스트를 통과시키려고 바꾸지 않는다. 틀려 보이면 멈추고 묻는다.
 - `bakerydemodb` · `media/`(원본 데이터)는 지우거나 덮어쓰지 않는다. 데이터를 바꾸는 명령(`flush` · `load_initial_data` · `migrate`)은 사람에게 묻고, 필요하면 복사본으로 시험한다.
 - `git commit` · `git tag` · `git push`는 사람이 시킬 때만 한다. 시크릿(`.env` 등)은 올리지 않는다.
+- **이 저장소는 `main` 브랜치 하나만 쓴다.** 작업 브랜치를 만들지 않고, 커밋은 `main`에 바로 한다(사람의 지시, 2026-12-14).
 - 패키지 설치 · Python 교체 · 키트 밖 변경은 사람에게 묻는다. `sudo`는 쓰지 않는다.
 - 한 번에 한 가지: 업그레이드 단계 하나가 끝나 테스트가 통과한 뒤에만 다음 단계로 간다.
 - 직접 열어 보지 않은 코드 · 문서는 근거로 쓰지 않는다. 버전 · API 이름은 공식 문서(`notes/DOCS_MCP.md`의 URL)로 확인한다.
